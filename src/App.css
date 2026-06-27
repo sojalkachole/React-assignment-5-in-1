@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  color: #38bdf8;
+  margin: 20px 0;
+}
+h2 {
+  color: #f8fafc;
+  margin-bottom: 15px;
+  text-align: center;
+}
+.container {
+  background: #1e293b;
+  width: 700px;
+  max-width: 90%;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.4);
+}
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+button {
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+button:hover {
+  background: #0284c7;
+}
+p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+.change {
+  margin: 20px auto;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+hr {
+  width: 80%;
+  margin: 40px auto;
+  border: 1px solid #38bdf8;
+}
+.project {
+  background: #1e293b;
+  width: 700px;
+  max-width: 90%;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 12px;
+  transition: all 0.3s;
+}
+.project:hover {
+  transform: scale(1.05);
+  box-shadow:
+    0 0 10px #963ab5,
+    0 0 20px #c74fff,
+    0 0 30px #6a338e;
+}
